@@ -26,7 +26,7 @@
 ### 1. 下载本项目
 
 ```bash
-git clone https://github.com/你的用户名/claude-zh-CN.git ~/claude-zh-CN
+git clone https://github.com/yinmaode/claude-zh-CN.git ~/claude-zh-CN
 ```
 
 ### 2. 打开 Claude Desktop
